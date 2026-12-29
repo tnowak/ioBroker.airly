@@ -78,6 +78,6 @@ Older entries are kept in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 
 The MIT License (MIT)
 
-Copyright (c) 2026 tnowak <tnowak@netventure.pl>
+Copyright (c) 2026-2027 tnowak <tnowak@netventure.pl>
 
 See [LICENSE](LICENSE) for the full text.
